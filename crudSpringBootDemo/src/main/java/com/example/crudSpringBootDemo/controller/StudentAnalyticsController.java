@@ -18,7 +18,8 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/students/analytics")
-public class StudentAnalyticsController {
+@Value("${app.export.admin-key}")
+    private String exportAdminKey;
 
     private static final String EXPORT_ADMIN_KEY = "sk_live_student_admin_987654321";
 
